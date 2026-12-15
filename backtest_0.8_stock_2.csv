@@ -1,0 +1,10 @@
+,Weekly Baseline,EOQ Policy
+Total Cost,4486.027397260274,475.99452054794534
+Holding Cost,6.027397260273987,105.99452054794534
+Ordering Cost,2800.0,300.0
+Stockout Cost,1680.0,70.0
+Orders Placed,56.0,6.0
+Lost Sales,168.0,7.0
+Fill Rate,40.0,97.5
+Ending Inventory,0.0,5.0
+Ending On Order,2.0,0.0
