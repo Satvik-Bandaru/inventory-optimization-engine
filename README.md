@@ -71,7 +71,23 @@ Run reliability tests:
 
 ## Experimental Results
 
-Pending completion of historical experiments.
+Backtest on Walmart M5 historical sales for one item over 389 test days,
+comparing a fixed weekly ordering baseline with the optimized EOQ +
+safety-stock + reorder-point policy.
+
+| Metric        | Weekly Baseline | EOQ Policy |
+|---------------|-----------------|------------|
+| Fill rate     | 40.0%           | 97.5%      |
+| Lost sales    | 168 units       | 7 units    |
+| Orders placed | 56              | 6          |
+
+Costs are modeled assumptions (see Limitations), so the comparison shows
+policy behavior, not real dollar savings. The item has no sales for roughly
+its first 900 days in the dataset.
+
+Full output: `backtest_results.csv`
+
+![Dashboard](dashboard.png)
 
 ## Limitations
 
